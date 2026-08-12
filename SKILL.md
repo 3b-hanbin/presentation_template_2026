@@ -54,6 +54,9 @@ Copy the complete markup for the closest example from `template.qmd`; do not rec
 | Show filtering across cohorts | `.tb-funnel` |
 | Compare two related groups | `.tb-split` |
 | Compare two charts or figures | `.tb-figure-grid` |
+| Feature one central equation | `.tb-math-hero` |
+| Show a short aligned derivation | `.tb-math-derivation` |
+| Pair math with interpretation | `.tb-math-explainer` |
 | Summarize headline numbers | `.tb-metric-row` |
 | Close the presentation | `.closing-slide` on the slide heading |
 

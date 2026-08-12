@@ -42,7 +42,7 @@ format:
 
 ## Included slide compositions
 
-The starter document demonstrates 15 slides, including comparison, evidence, process, range, transition, equation, input/output, filtering, split-panel, pipeline, paired-figure, metric, and closing layouts.
+The starter document demonstrates 18 slides, including comparison, evidence, process, range, transition, input/output, filtering, split-panel, pipeline, paired-figure, mathematical, metric, and closing layouts.
 
 <table>
   <tr>
@@ -65,6 +65,14 @@ The starter document demonstrates 15 slides, including comparison, evidence, pro
 
 ![Paired figure slide](docs/images/paired-figures.png)
 
+### Mathematical slides
+
+The template keeps Quarto's standard Pandoc/MathJax syntax and provides three presentation treatments: a focal display equation, a short aligned derivation, and an equation paired with plain-language interpretation.
+
+![Focal mathematical equation slide](docs/images/math-equations.jpg)
+
+Use `$...$` for inline notation and `$$...$$` for display equations. For multi-line reasoning, use an `aligned` environment inside display math so operators share a consistent reading axis.
+
 Copy the complete markup for the closest example from [`template.qmd`](template.qmd), then replace the sample copy while retaining its hierarchy and classes.
 
 ### Layout classes
@@ -82,6 +90,9 @@ Copy the complete markup for the closest example from [`template.qmd`](template.
 | Show filtering across cohorts | `.tb-funnel` |
 | Compare related groups | `.tb-split` |
 | Compare charts or figures | `.tb-figure-grid` |
+| Feature one central equation | `.tb-math-hero` |
+| Show a short aligned derivation | `.tb-math-derivation` |
+| Pair math with interpretation | `.tb-math-explainer` |
 | Summarize headline numbers | `.tb-metric-row` |
 | Close the presentation | `.closing-slide` |
 

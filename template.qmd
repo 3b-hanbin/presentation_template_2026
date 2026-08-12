@@ -212,6 +212,86 @@ Give two charts equal visual weight when the audience should compare patterns ra
   <div class="tb-figure"><div class="tb-figure-frame"><div class="tb-figure-placeholder">Place chart or figure B here</div></div></div>
 </div>
 
+## One equation can carry the central claim
+
+::: {.tb-kicker}
+Focal equation
+:::
+
+::: {.tb-lead}
+Use one centered display equation when the relationship itself is the main message.
+:::
+
+::: {.tb-math-hero}
+$$
+P(H \mid D) = \frac{P(D \mid H)\,P(H)}{P(D)}
+$$
+:::
+
+::: {.tb-math-key}
+<span><b>$H$</b> hypothesis</span>
+<span><b>$D$</b> observed data</span>
+<span><b>$P(H \mid D)$</b> updated belief</span>
+:::
+
+::: {.tb-takeaway}
+**Reading** <span>Evidence updates the prior belief in proportion to how well the hypothesis predicts the data.</span>
+:::
+
+## Aligned equations reveal the reasoning
+
+::: {.tb-kicker}
+Short derivation
+:::
+
+::: {.tb-lead}
+Align operators and keep the derivation to a few meaningful transformations.
+:::
+
+::: {.tb-math-derivation}
+$$
+\begin{aligned}
+L(\theta)
+  &= \prod_{i=1}^{n} p(x_i \mid \theta) \\
+\log L(\theta)
+  &= \sum_{i=1}^{n} \log p(x_i \mid \theta) \\
+\hat{\theta}
+  &= \underset{\theta}{\operatorname{arg\,max}}\; \log L(\theta)
+\end{aligned}
+$$
+:::
+
+::: {.tb-math-note}
+<strong>Why align?</strong>
+<span>The shared equals sign creates a stable reading path while each line advances the argument.</span>
+:::
+
+## Pair the equation with its interpretation
+
+::: {.tb-kicker}
+Equation + explanation
+:::
+
+::: {.tb-math-explainer}
+::: {.tb-math-expression}
+$$
+f(x) =
+\begin{cases}
+0, & x < \tau \\
+1, & x \ge \tau
+\end{cases}
+$$
+:::
+
+::: {.tb-math-interpretation}
+<div class="tb-panel-title">A threshold turns a score into a decision</div>
+
+- Values below $\tau$ remain in the baseline group.
+- Values at or above $\tau$ trigger the selected action.
+- Move $\tau$ to make the trade-off explicit.
+:::
+:::
+
 ## Metrics use color to rank attention
 
 ::: {.tb-kicker}
