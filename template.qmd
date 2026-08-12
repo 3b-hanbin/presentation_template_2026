@@ -1,0 +1,234 @@
+---
+title: "3billion Quarto presentation system"
+subtitle: "Reusable slide types tuned for RevealJS"
+author: "16:9 presentation framework"
+format:
+  threebillion-revealjs: default
+---
+
+## One system supports a complete presentation
+
+::: {.tb-kicker}
+Design system
+:::
+
+::: {.tb-lead}
+Use a small set of Quarto-native compositions to move from context and evidence to decisions and action.
+:::
+
+::: {.columns style="margin-top: 54px; gap: 54px;"}
+::: {.column width="50%"}
+
+**Core palette**
+
+- Navy `#040435`
+- Blue `#1A66FF`
+- Red `#FF142D`
+- Light gray `#F0F2F5`
+
+:::
+::: {.column width="50%"}
+
+**Typography and rhythm**
+
+- Noto Sans with sensible fallbacks
+- White titles in the navy masthead
+- Wide margins and clear hierarchy
+- Flat compositions with selective framing
+
+:::
+:::
+
+## Compare two states around one central question
+
+::: {.tb-kicker}
+Comparison
+:::
+
+::: {.tb-lead}
+Use this layout for before-and-after states, competing approaches, or a problem and its resolution.
+:::
+
+<div class="tb-comparison">
+  <div class="tb-comparison-panel"><div class="tb-comparison-title">Current state</div><div class="tb-comparison-value">Fragmented</div><div class="tb-caption">Information is available, but the relationship between pieces remains unclear.</div></div>
+  <div class="tb-connector"><span>the shift</span>→</div>
+  <div class="tb-comparison-panel tb-accent-blue"><div class="tb-comparison-title">Desired state</div><div class="tb-comparison-value">Connected</div><div class="tb-caption">The same evidence becomes useful when the links are made explicit.</div></div>
+</div>
+
+## One visual clue can anchor an explanation
+
+::: {.tb-kicker}
+Evidence highlight
+:::
+
+::: {.tb-lead}
+Keep the visual grammar simple: emphasize two observations and the relationship that joins them.
+:::
+
+<div class="tb-evidence">
+  <div class="tb-label">One observation connects</div>
+  <div class="tb-evidence-track"><span>A</span><i></i><span>B</span></div>
+  <div class="tb-caption">A short caption explains why the connection matters to the audience.</div>
+</div>
+
+::: {.tb-takeaway}
+**Use when** <span>one piece of evidence deserves more attention than a dense diagram or paragraph.</span>
+:::
+
+## Three steps show how work becomes an outcome
+
+::: {.tb-kicker}
+Sequential flow
+:::
+
+::: {.tb-lead}
+Each stage carries one action; arrows explain the handoff rather than decorating the slide.
+:::
+
+<div class="tb-flow">
+  <div class="tb-flow-step"><div class="tb-flow-number">1</div><div class="tb-flow-title">Frame the question</div><p>Define the decision, audience, and evidence that will be needed.</p></div>
+  <div class="tb-connector"><span>then</span>→</div>
+  <div class="tb-flow-step tb-accent-blue"><div class="tb-flow-number">2</div><div class="tb-flow-title">Evaluate evidence</div><p>Compare the most relevant signals using one consistent standard.</p></div>
+  <div class="tb-connector"><span>so</span>→</div>
+  <div class="tb-flow-step tb-accent-red"><div class="tb-flow-number">3</div><div class="tb-flow-title">Choose an action</div><p>Translate the result into a clear decision or next step.</p></div>
+</div>
+
+## Overlap explains continuity across separate pieces
+
+::: {.tb-kicker}
+Range and timeline
+:::
+
+::: {.tb-lead}
+Staggered bars make handoffs, coverage, dependencies, or connected intervals easy to see.
+:::
+
+<div class="tb-overlap">
+  <div class="tb-overlap-scale"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+  <div class="tb-overlap-bar">Phase 1</div>
+  <div class="tb-overlap-bar">Phase 2</div>
+  <div class="tb-overlap-bar">Phase 3</div>
+  <div class="tb-caption">Each overlap carries context forward, creating one continuous story.</div>
+</div>
+
+## Full-navy slides create a deliberate pause {.transition-slide}
+
+::: {.tb-kicker style="color: #4D88FF; margin-top: 96px;"}
+Section transition
+:::
+
+::: {.tb-lead style="color: white; max-width: 980px;"}
+Use this mode for a new chapter, a central claim, or a shift from analysis to action.
+:::
+
+## Combine complementary inputs into one stronger result
+
+::: {.tb-kicker}
+Equation
+:::
+
+<div class="tb-equation">
+  <div class="tb-panel"><div class="tb-panel-title">Direct evidence</div><p>Ground the argument in observations the audience can inspect.</p></div>
+  <div class="tb-symbol">+</div>
+  <div class="tb-panel tb-accent-blue"><div class="tb-panel-title">Existing context</div><p>Add prior knowledge that helps interpret or organize the evidence.</p></div>
+  <div class="tb-symbol tb-symbol-red">=</div>
+  <div class="tb-panel tb-accent-red"><div class="tb-panel-title">Stronger conclusion</div><p>Show the new capability or insight created by combining both sources.</p></div>
+</div>
+
+## Inputs and outputs clarify a working system
+
+::: {.tb-kicker}
+System flow
+:::
+
+<div class="tb-io">
+  <div class="tb-panel"><div class="tb-panel-title">Input A</div><p>The first source supplies the core observations.</p></div>
+  <div class="tb-symbol">+</div>
+  <div class="tb-panel tb-accent-blue"><div class="tb-panel-title">Input B</div><p>The second source adds context or constraints.</p></div>
+  <div class="tb-symbol">→</div>
+  <div class="tb-panel tb-accent-red"><div class="tb-panel-title">Usable output</div><p>The result supports a downstream decision, workflow, or analysis.</p></div>
+</div>
+
+::: {.tb-takeaway}
+**Practical benefit** <span>State what the output enables, not only what the system produces.</span>
+:::
+
+## A funnel makes selection criteria visible
+
+::: {.tb-kicker}
+Filtration
+:::
+
+::: {.tb-lead}
+Parallel rows allow two cohorts or scenarios to be compared through the same stages.
+:::
+
+<div class="tb-funnel">
+  <div class="tb-funnel-row"><div class="tb-funnel-kind">Group A</div><div class="tb-funnel-stage"><strong>5,500</strong><span>starting records</span></div><div class="tb-funnel-arrow">→</div><div class="tb-funnel-stage"><strong>3,700</strong><span>eligible records</span></div><div class="tb-funnel-arrow">→</div><div class="tb-funnel-stage tb-accent-red"><strong>230</strong><span>final cohort</span></div></div>
+  <div class="tb-funnel-row"><div class="tb-funnel-kind">Group B</div><div class="tb-funnel-stage"><strong>5,500</strong><span>starting records</span></div><div class="tb-funnel-arrow">→</div><div class="tb-funnel-stage"><strong>1,800</strong><span>eligible records</span></div><div class="tb-funnel-arrow">→</div><div class="tb-funnel-stage tb-accent-blue"><strong>330</strong><span>final cohort</span></div></div>
+</div>
+
+## Split panels compare related populations
+
+::: {.tb-kicker}
+Two-panel detail
+:::
+
+<div class="tb-split">
+  <div class="tb-panel"><div class="tb-panel-title">Scenario A</div><div class="tb-split-line"><span>Build</span><b>210 samples</b><b>220k records</b></div><div class="tb-split-line"><span>Test</span><b>50 samples</b><b>950k records</b></div></div>
+  <div class="tb-panel tb-accent-blue"><div class="tb-panel-title">Scenario B</div><div class="tb-split-line"><span>Build</span><b>130 samples</b><b>11.7m records</b></div><div class="tb-split-line"><span>Test</span><b>30 samples</b><b>60m records</b></div></div>
+</div>
+
+::: {.tb-takeaway}
+**Design cue** <span>Use identical row structures so differences can be read without extra explanation.</span>
+:::
+
+## A pipeline links evidence to a decision
+
+::: {.tb-kicker}
+Model or analytical workflow
+:::
+
+<div class="tb-pipeline">
+  <div class="tb-panel"><div class="tb-panel-title">Observed results</div><p>Start with evidence generated by the working process.</p></div>
+  <div class="tb-symbol">→</div>
+  <div class="tb-panel tb-accent-blue"><div class="tb-panel-title">Analytical model</div><p>Combine several signals into one interpretable score or classification.</p></div>
+  <div class="tb-symbol">→</div>
+  <div class="tb-panel tb-accent-red"><div class="tb-panel-title">Prioritized action</div><p>Rank the opportunities where intervention is most valuable.</p></div>
+</div>
+
+## Paired figures make trade-offs comparable
+
+::: {.tb-kicker}
+Results
+:::
+
+::: {.tb-lead}
+Give two charts equal visual weight when the audience should compare patterns rather than magnitudes alone.
+:::
+
+<div class="tb-figure-grid">
+  <div class="tb-figure"><div class="tb-figure-frame"><div class="tb-figure-placeholder">Place chart or figure A here</div></div></div>
+  <div class="tb-figure"><div class="tb-figure-frame"><div class="tb-figure-placeholder">Place chart or figure B here</div></div></div>
+</div>
+
+## Metrics use color to rank attention
+
+::: {.tb-kicker}
+Data summary
+:::
+
+::: {.tb-metric-row}
+<div class="tb-metric"><strong>84%</strong><span>primary outcome</span></div>
+<div class="tb-metric"><strong>3.2×</strong><span>comparative effect</span></div>
+<div class="tb-metric"><strong>12</strong><span>critical cases</span></div>
+<div class="tb-metric"><strong>2026</strong><span>planning horizon</span></div>
+:::
+
+::: {.tb-takeaway}
+**Reading order** <span>Lead with the result, then use one short descriptor to explain what it means.</span>
+:::
+
+## Ready to build {.closing-slide}
+
+Choose the composition that best advances the story, then replace the example content without changing the visual hierarchy.
