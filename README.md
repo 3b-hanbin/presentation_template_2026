@@ -67,7 +67,7 @@ The starter document demonstrates 18 slides, including comparison, evidence, pro
 
 ### Mathematical slides
 
-The template keeps Quarto's standard Pandoc/MathJax syntax and provides three presentation treatments: a focal display equation, a short aligned derivation, and an equation paired with plain-language interpretation.
+The template keeps Quarto's standard Pandoc/MathJax syntax and provides three restrained, LaTeX-inspired treatments: a focal display equation, a short aligned derivation, and an equation paired with plain-language interpretation.
 
 ![Focal mathematical equation slide](docs/images/math-equations.jpg)
 

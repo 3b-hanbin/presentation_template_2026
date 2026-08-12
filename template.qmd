@@ -262,7 +262,7 @@ $$
 :::
 
 ::: {.tb-math-note}
-<strong>Why align?</strong>
+<strong>Remark.</strong>
 <span>The shared equals sign creates a stable reading path while each line advances the argument.</span>
 :::
 
@@ -284,7 +284,7 @@ $$
 :::
 
 ::: {.tb-math-interpretation}
-<div class="tb-panel-title">A threshold turns a score into a decision</div>
+<div class="tb-math-heading">Interpretation</div>
 
 - Values below $\tau$ remain in the baseline group.
 - Values at or above $\tau$ trigger the selected action.
